@@ -17,8 +17,8 @@ como poster, nome, ano de lançamento, diretor e a sinopse. Apresentando algumas
 
 **Cronograma do Projeto**
 
-[em construção]
-
+O cronograma do projeto pode ser acompanhado através do quadro disponível na aba de projetos ou acessando [este link](https://github.com/rhebecaabreu/sw-films/projects/1).  
+O projeto conta com uma única Sprint, que começou no dia 06/02/2018 e será finalizada no dia 09/02/2018. 
 
 **Observações**
 
