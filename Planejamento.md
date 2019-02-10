@@ -29,7 +29,7 @@ O projeto conta com uma única Sprint, que começou no dia 06/02/2018 e será fi
 
 # Decisões de implementação
 
-O desenvolvimento do projeto segue a Arquitetura de Componentes do Android definido pela [Google](https://developer.android.com/topic/libraries/architecture/). A Arquitetura de Componentes define três principais Camadas: Model, View e ViewModel.
+O desenvolvimento do projeto deve seguir a Arquitetura de Componentes do Android definido pela [Google](https://developer.android.com/topic/libraries/architecture/). A Arquitetura de Componentes define três principais Camadas: Model, View e ViewModel.
 
 A View é responsável por informar a ViewModel sobre as ações do usuário, bem como os dados fornecidos por ele. A ViewModel deve fornecer os dados atualizados para a View e responder a certas ações do usuário. A Model é onde está contida as regras de negócio da aplicação, bem como os serviços de cache e consultas ao(s) serviço(s).
 
