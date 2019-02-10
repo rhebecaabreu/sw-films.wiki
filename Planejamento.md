@@ -27,7 +27,9 @@ Para desenvolvimento deste projeto serão necessários algumas tecnologias tais 
 O cronograma do projeto pode ser acompanhado através do quadro disponível na aba de projetos ou acessando [este link](https://github.com/rhebecaabreu/sw-films/projects/1).  
 O projeto conta com uma única Sprint, que começou no dia 06/02/2018 e será finalizada no dia 09/02/2018. 
 
-# Observações
+# Decisões de implementação
 
-Alguns detalhes de tarefas podem ser encontrados em [Projects](https://github.com/rhebecaabreu/sw-films/projects)
+O desenvolvimento do projeto segue a Arquitetura de Componentes do Android definido pela [Google](https://developer.android.com/topic/libraries/architecture/). A Arquitetura de Componentes define três principais Camadas: Model, View e ViewModel.
+
+A View é responsável por informar a ViewModel sobre as ações do usuário, bem como os dados fornecidos por ele. A ViewModel deve fornecer os dados atualizados para a View e responder a certas ações do usuário. A Model é onde está contida as regras de negócio da aplicação, bem como os serviços de cache e consultas ao(s) serviço(s).
 
