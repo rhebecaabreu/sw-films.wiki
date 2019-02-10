@@ -28,5 +28,6 @@ O cronograma do projeto pode ser acompanhado através do quadro disponível na a
 O projeto conta com uma única Sprint, que começou no dia 06/02/2018 e será finalizada no dia 09/02/2018. 
 
 # Observações
-O projeto será desenvolvido utilizando a API do Star Wars, disponível [neste link](https://swapi.co/).
+
+Alguns detalhes de tarefas podem ser encontrados em [Projects](https://github.com/rhebecaabreu/sw-films/projects)
 
